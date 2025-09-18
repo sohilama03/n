@@ -1,0 +1,169 @@
+/* عشان الفوتر يفضل تحت */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: url("../img/Kal.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Brush Script MT', cursive;
+  direction: rtl;
+}
+
+/* المحتوى الرئيسي ياخد المساحة */
+.profile {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  margin: 50px auto;
+  flex-wrap: wrap;
+}
+
+/* زرار البورجر */
+.burger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: wheat;
+  z-index: 2000;
+}
+
+/* الموبايل */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    text-align: center;
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+  }
+
+  nav ul.show {
+    max-height: 300px;
+  }
+
+  header li {
+    margin: 10px 0;
+    display: block;
+  }
+
+  .burger {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+  }
+}
+
+.container {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  direction: ltr;
+}
+
+header {
+  margin: 0;
+  color: wheat;
+  padding-top: 0.02%;
+  min-height: 1%;
+}
+
+header a {
+  color: wheat;
+  text-decoration: none;
+  font-size: 150%;
+}
+
+a:hover {
+  text-decoration: underline wavy wheat;
+}
+
+header li {
+  display: inline-block;
+  margin-left: 15%;
+}
+
+.my-img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.info {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  direction: ltr;
+  max-width: 500px;
+}
+
+/* اسمك */
+.glow-name {
+  color: rgb(241, 116, 235);
+  text-shadow: 
+    0 0 3px rgb(97, 84, 97), 
+    0 0 6px rgb(240, 156, 240);
+  margin-bottom: 20px;
+  font-size: 3vw;
+}
+
+/* النصوص */
+.line0 { color: wheat; font-size: 5vw; }
+.line1 { color: wheat; font-size: 2.66vw; }
+.line2 { font-size: 1.30vw; color: white; }
+
+/* الفوتر */
+footer {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.082);
+  color: wheat;
+  padding: 10px 0;
+  width: 100%;
+  margin-top: auto; /* يخلي الفوتر ينزل تحت */
+}
+
+/* الموبايل الصغير */
+@media (max-width: 600px) {
+  .profile {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .my-img {
+    width: 200px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+  }
+
+  .line0 { font-size: 10vw; }
+  .line1 { font-size: 7vw; }
+  .glow-name { font-size: 8vw; }
+  .line2 { font-size: 6vw; }
+}
